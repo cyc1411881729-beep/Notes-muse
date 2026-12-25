@@ -27,6 +27,9 @@ arduino/
     ├── 位与字节操作.md
     ├── 中断.md
     ├── 高级输入输出.md
+    ├── SPI通信.md
+    ├── I2C通信Wire.md
+    ├── Stream与Print.md
     ├── 速查表.md
     └── ……
 ```
@@ -52,10 +55,12 @@ arduino/
 - [位与字节操作](基础语法/位与字节操作.md)：`bit()`、`bitRead()`、`bitWrite()`、`lowByte()`/`highByte()` 等
 - [中断](基础语法/中断.md)：`attachInterrupt()`、`detachInterrupt()`、`interrupts()`/`noInterrupts()`
 - [高级输入输出](基础语法/高级输入输出.md)：`tone()`/`noTone()`、`pulseIn()`、`shiftIn()`/`shiftOut()`
+- [SPI通信](基础语法/SPI通信.md)：`SPISettings`、`beginTransaction()`、`transfer()`
+- [I2C通信Wire](基础语法/I2C通信Wire.md)：`Wire.begin()`、`beginTransmission()`、`requestFrom()`、地址扫描
+- [Stream与Print](基础语法/Stream与Print.md)：`print()`/`write()`、`parseInt()`、`readStringUntil()` 等共用接口
 
 ### 后续主题
 
-- 通信接口：SPI、Wire（I2C）、Stream、Print
 - USB 与 Wi-Fi：Keyboard、Mouse、WiFi 等
 - 常用库与示例项目
 
@@ -68,5 +73,6 @@ arduino/
 - [x] 程序结构：控制结构、自定义函数、运算符
 - [x] 数组与字符串、数学、三角函数、随机数、字符判断
 - [x] 函数：位与字节、中断、高级输入输出
-- [ ] 函数：通信接口、USB、Wi-Fi、变量与常量补充
+- [x] 函数：通信接口（SPI、Wire、Stream、Print）
+- [ ] 函数：USB、Wi-Fi、变量与常量补充
 - [ ] 补充自己的示例项目和排错记录
