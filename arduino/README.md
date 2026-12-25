@@ -24,6 +24,9 @@ arduino/
     ├── 数学函数.md
     ├── 三角函数与随机数.md
     ├── 字符判断.md
+    ├── 位与字节操作.md
+    ├── 中断.md
+    ├── 高级输入输出.md
     ├── 速查表.md
     └── ……
 ```
@@ -46,12 +49,12 @@ arduino/
 - [数学函数](基础语法/数学函数.md)：`abs()`、`min()`/`max()`、`constrain()`、`map()`、`pow()`、`sq()`、`sqrt()`
 - [三角函数与随机数](基础语法/三角函数与随机数.md)：`sin()`/`cos()`/`tan()`、`random()`、`randomSeed()`
 - [字符判断](基础语法/字符判断.md)：`isAlpha()`、`isDigit()` 等字符类别判断
+- [位与字节操作](基础语法/位与字节操作.md)：`bit()`、`bitRead()`、`bitWrite()`、`lowByte()`/`highByte()` 等
+- [中断](基础语法/中断.md)：`attachInterrupt()`、`detachInterrupt()`、`interrupts()`/`noInterrupts()`
+- [高级输入输出](基础语法/高级输入输出.md)：`tone()`/`noTone()`、`pulseIn()`、`shiftIn()`/`shiftOut()`
 
 ### 后续主题
 
-- 中断：`attachInterrupt()` 等
-- 位与字节操作
-- 高级输入输出：`tone()`、`pulseIn()`、`shiftIn()`、`shiftOut()` 等
 - 通信接口：SPI、Wire（I2C）、Stream、Print
 - USB 与 Wi-Fi：Keyboard、Mouse、WiFi 等
 - 常用库与示例项目
@@ -64,6 +67,6 @@ arduino/
 - [x] 时间与延时、串口通信
 - [x] 程序结构：控制结构、自定义函数、运算符
 - [x] 数组与字符串、数学、三角函数、随机数、字符判断
-- [ ] 函数：位与字节
-- [ ] 函数：中断、高级输入输出、通信接口、USB、Wi-Fi
+- [x] 函数：位与字节、中断、高级输入输出
+- [ ] 函数：通信接口、USB、Wi-Fi、变量与常量补充
 - [ ] 补充自己的示例项目和排错记录
