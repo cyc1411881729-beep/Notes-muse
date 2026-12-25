@@ -31,8 +31,11 @@ Notes-muse/
 │   └── README.md
 ├── Esp8266/
 │   └── README.md
-└── python/
-    └── README.md
+├── python/
+│   └── README.md
+└── github/
+    ├── README.md
+    └── GitHub使用笔记.md
 ```
 
 > 说明：`arduino/基础语法/` 下的笔记会随着翻译整理进度逐步补齐；`Esp32/`、`Esp8266/`、`python/` 先建索引，后续再往里面加笔记。Git 不保存空目录，所以每个目录至少放一个 `README.md` 索引。
