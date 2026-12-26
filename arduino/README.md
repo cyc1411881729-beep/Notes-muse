@@ -33,8 +33,9 @@ arduino/
     ├── USB键盘Keyboard.md
     ├── USB鼠标Mouse.md
     ├── WiFi无线网络.md
-    ├── 速查表.md
-    └── ……
+    ├── 常量与类型转换.md
+    ├── 作用域与限定符.md
+    └── 速查表.md
 ```
 
 ## 笔记索引
@@ -64,10 +65,11 @@ arduino/
 - [USB键盘Keyboard](基础语法/USB键盘Keyboard.md)：`Keyboard.begin()`、`print()`、`press()`/`releaseAll()`、修饰键
 - [USB鼠标Mouse](基础语法/USB鼠标Mouse.md)：`Mouse.move()`、`click()`、`press()`/`release()`、`isPressed()`
 - [WiFi无线网络](基础语法/WiFi无线网络.md)：`WiFi.begin()`、`status()`、`scanNetworks()`、服务器与客户端
+- [常量与类型转换](基础语法/常量与类型转换.md)：`HIGH`/`LOW`、引脚模式、整数/浮点常量、进制与后缀、`int()`/`byte()`/`float()` 等转换
+- [作用域与限定符](基础语法/作用域与限定符.md)：变量作用域、`const`、`static`、`volatile`、`sizeof`、`PROGMEM` 与 `F()` 宏
 
 ### 后续主题
 
-- 变量与常量补充
 - 常用库与示例项目
 
 ## 整理进度
@@ -81,5 +83,6 @@ arduino/
 - [x] 函数：位与字节、中断、高级输入输出
 - [x] 函数：通信接口（SPI、Wire、Stream、Print）
 - [x] 函数：USB（Keyboard、Mouse）、Wi-Fi
-- [ ] 变量与常量补充
+- [x] 变量与常量补充（常量与类型转换、作用域与限定符）
+- [x] 补全速查表
 - [ ] 补充自己的示例项目和排错记录
